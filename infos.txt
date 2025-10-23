@@ -1,0 +1,51 @@
+Modpack by kæyky
+
+O pacote reúne uma coleção de aprimoramentos visuais e funcionais voltados para deixar Stardew Valley mais detalhado, natural e personalizável. As mudanças incluem recolorações completas dos ambientes, interiores mais realistas, prédios que se adaptam às estações e uma renovação completa dos sprites e retratos dos personagens, com versões em estilo anime e visuais aprimorados para os aldeões.
+
+O jogador pode personalizar livremente sua aparência com novos cabelos, roupas e acessórios, alterando tudo em tempo real dentro do jogo. O cavalo e os animais domésticos também foram redesenhados com novos modelos e variações. O sistema de colheita foi ajustado para permitir colher com a foice, tornando o trabalho mais fluido e rápido.
+
+Além disso, há melhorias na interface, nos reflexos e efeitos visuais, bem como ferramentas utilitárias que simplificam a jogabilidade, como acesso remoto a baús e menus de configuração para todos os mods. O resultado é uma experiência mais polida, bonita e prática, mantendo a essência do jogo original.
+
+Instruções de instalação:
+
+1. Extraia o conteúdo do .zip diretamente na pasta Stardew Valley/Mods/.
+2. Execute o jogo pelo SMAPI.
+3. Certifique-se de ter o Content Patcher e o Generic Mod Config Menu instalados.
+
+LISTA DE MODS:
+
+[FS] Genshin Hair
+[CP] 8bit’s Hairstyles
+[CP] Burnt Sienna Wood and Gold Craftables
+[CP] Custom Menu Background
+[CP] Cuter Coops and Better Barns
+[CP] DaisyNiko’s Earthly Recolour
+[CP] Elle’s Cuter Dogs
+[CP] Elle’s New Horses
+[CP] Events Expansion
+[CP] Oasis Greenhouse
+[CP] Portrait Anime Mods OhoDavi
+[CP] Prettier Interior
+[CP] Seasonal Japanese Buildings
+[CP] Peach yogurt’s Sprites
+[FS] Smallcopper’s Hairs
+BeePaths
+ChestsAnywhere
+ConsoleCommands
+ContentPatcher
+DialogueDisplayFramework
+DynamicReflections
+Earthy Inspired Sprites
+FashionSense
+GenericModConfigMenu
+HarvestWithScythe
+HorseSqueeze
+ImmersiveScarecrows
+InfallibleFishing
+InfiniteZoom
+Night Market Expansion
+SaveBackup
+SkullCavernElevator
+StardewHack
+StardewProgress
+UIInfoSuite2
